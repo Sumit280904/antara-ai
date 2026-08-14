@@ -1,0 +1,6 @@
+[tool.pyrefly]
+python_interpreter = "/Users/kartikeya/Documents/mprj/Antara/antara-ai/venv/bin/python"
+search_path = [
+  ".",
+  "/Users/kartikeya/Documents/mprj/Antara/antara-ai/venv/lib/python3.9/site-packages",
+]

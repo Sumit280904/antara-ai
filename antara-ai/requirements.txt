@@ -1,0 +1,11 @@
+fastapi[standard]
+uvicorn
+transformers
+torch
+spacy
+scikit-learn
+sentence-transformers
+joblib
+pandas
+numpy
+groq
